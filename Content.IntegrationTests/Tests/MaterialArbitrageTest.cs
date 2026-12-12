@@ -33,7 +33,8 @@ public sealed class MaterialArbitrageTest
 {
     // These sets are for selectively excluding recipes from arbitrage.
     // You should NOT be adding to these. They exist here for downstreams and potential future issues.
-    private readonly HashSet<string> _destructionArbitrageIgnore = [];
+    // Stone chickens drop ore when destroyed on purpose, so they get the same exemption as in Trauma-Station.
+    private readonly HashSet<string> _destructionArbitrageIgnore = ["MobStoneRooster", "MobStoneHen", "MobChickStone"];
     private readonly HashSet<string> _compositionArbitrageIgnore = [];
 
     [Test]
